@@ -1,0 +1,4 @@
+#!/usr/bin/env ruby
+
+require 'hola_ayush'
+puts HolaAyush.hello(ARGV[0])
